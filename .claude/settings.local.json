@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/e037925/OneDrive - Mastercard/Desktop/dist-v1/Demo/**)",
+      "Bash(find \"C:\\\\Users\\\\e037925\\\\OneDrive - Mastercard\\\\Desktop\\\\dist-v1\" -type f \\\\\\( -name \"*.md\" -o -name \"*.txt\" -o -name \"*.json\" -o -name \"*.js\" -o -name \"*.css\" \\\\\\) | head -20)",
+      "Read(//c/Users/e037925/OneDrive - Mastercard/Desktop/dist-v1/**)",
+      "Bash(grep -n \"version:8\" \"C:\\\\\\\\Users\\\\\\\\e037925\\\\\\\\OneDrive - Mastercard\\\\\\\\Desktop\\\\\\\\dist-v1\\\\\\\\Demo\\\\\\\\index-v1.html\")",
+      "Bash(grep -a \"version:8\" \"C:\\\\\\\\Users\\\\\\\\e037925\\\\\\\\OneDrive - Mastercard\\\\\\\\Desktop\\\\\\\\dist-v1\\\\\\\\Demo\\\\\\\\index-v1.html\")"
+    ]
+  }
+}

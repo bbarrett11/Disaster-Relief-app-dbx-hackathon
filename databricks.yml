@@ -1,0 +1,26 @@
+# This is a Declarative Automation Bundle definition for 2026 DB Hackathon.
+# The Databricks extension requires databricks.yml configuration file.
+# See https://docs.databricks.com/dev-tools/bundles/index.html for documentation.
+
+bundle:
+  name: 2026 DB Hackathon
+
+resources:
+  apps:
+    disaster_response_app:
+      name: disaster-response-platform
+      description: "Disaster Response Mission Control — healthcare gap & optimal site finder"
+      source_code_path: .
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://dbc-ec4432d2-bb25.cloud.databricks.com
+
+  ## Optionally, there could be 'staging' or 'prod' targets here.
+  #
+  # prod:
+  #   workspace:
+  #     host: https://dbc-ec4432d2-bb25.cloud.databricks.com

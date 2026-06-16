@@ -1,0 +1,82 @@
+event_name,start_date,end_date,primary_state1,primary_state2,additional_states_affected1,additional_states_affected2,additional_states_affected3,additional_states_affected4,event_type,flood_type,drought_type
+1977 Diviseema Cyclone,11/14/1977,11/20/1977,Andhra Pradesh,,,,,,Cyclone,NA,NA
+1998 Kandla Cyclone,6/4/1998,6/11/1998,Gujarat,,,,,,Cyclone,NA,NA
+1999 Odisha Super Cyclone,10/25/1999,11/3/1999,Odisha,,Andhra Pradesh,West Bengal,,,Cyclone,NA,NA
+Aila 2009,5/23/2009,5/27/2009,West Bengal,,Odisha,,,,Cyclone,NA,NA
+Phailin 2013,10/4/2013,10/14/2013,Odisha,,Andhra Pradesh,,,,Cyclone,NA,NA
+Hudhud 2014,10/7/2014,10/14/2014,Andhra Pradesh,,Odisha,,,,Cyclone,NA,NA
+Vardah 2016,12/6/2016,12/13/2016,Tamil Nadu,,,,,,Cyclone,NA,NA
+Ockhi 2017,11/29/2017,12/6/2017,Tamil Nadu,Kerala,Lakshadweep,,,,Cyclone,NA,NA
+Titli 2018,10/8/2018,10/12/2018,Andhra Pradesh,Odisha,,,,,Cyclone,NA,NA
+Gaja 2018,11/10/2018,11/16/2018,Tamil Nadu,,,,,,Cyclone,NA,NA
+Fani 2019,4/26/2019,5/4/2019,Odisha,,West Bengal,Andhra Pradesh,,,Cyclone,NA,NA
+Vayu 2019,6/10/2019,6/17/2019,Gujarat,,,,,,Cyclone,NA,NA
+Amphan 2020,5/16/2020,5/21/2020,West Bengal,,Odisha,,,,Cyclone,NA,NA
+Nisarga 2020,6/1/2020,6/4/2020,Maharashtra,,,,,,Cyclone,NA,NA
+Nivar 2020,11/23/2020,11/27/2020,Tamil Nadu,Puducherry,,,,,Cyclone,NA,NA
+Tauktae 2021,5/14/2021,5/19/2021,Gujarat,Maharashtra,Kerala,Goa,Karnataka,,Cyclone,NA,NA
+Yaas 2021,5/23/2021,5/28/2021,Odisha,West Bengal,,,,,Cyclone,NA,NA
+Mandous 2022,12/7/2022,12/10/2022,Tamil Nadu,Puducherry,,,,,Cyclone,NA,NA
+Biparjoy 2023,6/6/2023,6/15/2023,Gujarat,,,,,,Cyclone,NA,NA
+1978 North India Floods,8/1/1978,9/30/1978,Uttar Pradesh,,Bihar,Haryana,Punjab,,Flood,River,NA
+1987 Bihar Floods,8/1/1987,9/30/1987,Bihar,,Uttar Pradesh,,,,Flood,River,NA
+2004 Assam Floods,7/1/2004,9/30/2004,Assam,,Meghalaya,Arunachal Pradesh,,,Flood,River,NA
+2005 Mumbai Floods,7/26/2005,7/27/2005,Maharashtra,,,,,,Flood,Urban,NA
+2007 South Asia Floods,7/1/2007,9/30/2007,Bihar,,Uttar Pradesh,Assam,West Bengal,,Flood,River,NA
+2008 Kosi River Floods,8/18/2008,9/30/2008,Bihar,,,,,,Flood,River,NA
+2009 Andhra Pradesh Floods,9/28/2009,10/10/2009,Andhra Pradesh,,,,,,Flood,River,NA
+2010 Leh Flash Floods,8/5/2010,8/6/2010,Ladakh,,,,,,Flood,Flash,NA
+2013 Uttarakhand Floods,6/14/2013,6/17/2013,Uttarakhand,,,,,,Flood,Flash,NA
+2014 Jammu & Kashmir Floods,9/2/2014,9/10/2014,Jammu & Kashmir,,,,,,Flood,River,NA
+2015 Chennai Floods,11/8/2015,12/2/2015,Tamil Nadu,,Puducherry,,,,Flood,Urban,NA
+2017 South Asia Floods,7/1/2017,9/30/2017,Assam,,Bihar,West Bengal,Uttar Pradesh,,Flood,River,NA
+2018 Kerala Floods,8/8/2018,8/25/2018,Kerala,,,,,,Flood,River,NA
+2019 Karnataka Floods,8/1/2019,8/20/2019,Karnataka,,Maharashtra,Kerala,,,Flood,River,NA
+2020 Hyderabad Floods,10/13/2020,10/15/2020,Telangana,,,,,,Flood,River,NA
+2020 Assam Floods,5/22/2020,9/30/2020,Assam,,,,,,Flood,River,NA
+2021 Chamoli Disaster,2/7/2021,2/7/2021,Uttarakhand,,,,,,Flood,GLOF,NA
+2021 Maharashtra Floods,7/22/2021,7/25/2021,Maharashtra,,,,,,Flood,Flash,NA
+2022 Assam Floods,5/1/2022,7/30/2022,Assam,,Meghalaya,Arunachal Pradesh,,,Flood,River,NA
+2023 Himachal Pradesh Floods,7/1/2023,8/31/2023,Himachal Pradesh,,Uttarakhand,,,,Flood,River,NA
+2023 Delhi Yamuna Floods,7/9/2023,7/15/2023,Delhi,,Uttar Pradesh,Haryana,,,Flood,River,NA
+2024 Wayanad Landslide Floods,7/30/2024,8/2/2024,Kerala,,,,,,Flood,Flash,NA
+2024 Andhra Pradesh Floods,9/1/2024,9/10/2024,Andhra Pradesh,,Telangana,,,,Flood,River,NA
+1987 India Drought,6/1/1987,11/30/1987,Rajasthan,Gujarat,Maharashtra,Karnataka,Andhra Pradesh,,Drought,NA,Meteorological
+2000 Rajasthan Drought,6/1/2000,12/31/2000,Rajasthan,,Gujarat,Madhya Pradesh,,,Drought,NA,Meteorological
+2002 India Drought,6/1/2002,11/30/2002,Rajasthan,Gujarat,Maharashtra,Karnataka,Andhra Pradesh,Madhya Pradesh,Drought,NA,Meteorological
+2003 Andhra Pradesh Drought,6/1/2003,12/31/2003,Andhra Pradesh,,Karnataka,Tamil Nadu,,,Drought,NA,Agricultural
+2004 India Drought,6/1/2004,11/30/2004,Maharashtra,Karnataka,Andhra Pradesh,Rajasthan,,,Drought,NA,Meteorological
+2009 India Drought,6/1/2009,11/30/2009,Bihar,Uttar Pradesh,Maharashtra,Karnataka,Rajasthan,,Drought,NA,Meteorological
+2012 Deccan Drought,6/1/2012,12/31/2012,Maharashtra,Karnataka,Andhra Pradesh,Rajasthan,Madhya Pradesh,,Drought,NA,Agricultural
+2014 Marathwada Drought,6/1/2014,5/31/2015,Maharashtra,,Karnataka,,,,Drought,NA,Hydrological
+2015 Bundelkhand Drought,6/1/2015,5/31/2016,Uttar Pradesh,Madhya Pradesh,,,,,Drought,NA,Hydrological
+2015 South India Drought,6/1/2015,5/31/2016,Karnataka,Andhra Pradesh,Tamil Nadu,Telangana,,,Drought,NA,Hydrological
+2016 Latur Drought,3/1/2016,6/30/2016,Maharashtra,,,,,,Drought,NA,Hydrological
+2017 Maharashtra Drought,6/1/2017,12/31/2017,Maharashtra,,Karnataka,Madhya Pradesh,,,Drought,NA,Agricultural
+2018 Tamil Nadu Drought,1/1/2018,12/31/2018,Tamil Nadu,,Karnataka,Andhra Pradesh,,,Drought,NA,Hydrological
+2019 Maharashtra Drought,6/1/2019,11/30/2019,Maharashtra,Karnataka,,,,,Drought,NA,Agricultural
+2023 Karnataka Drought,6/1/2023,11/30/2023,Karnataka,,Andhra Pradesh,Tamil Nadu,Telangana,,Drought,NA,Agricultural
+1991 Uttarkashi Earthquake,10/20/1991,10/20/1991,Uttarakhand,,,,,,Earthquake,NA,NA
+1993 Latur Earthquake,9/30/1993,9/30/1993,Maharashtra,,Karnataka,,,,Earthquake,NA,NA
+1997 Jabalpur Earthquake,5/22/1997,5/22/1997,Madhya Pradesh,,,,,,Earthquake,NA,NA
+1999 Chamoli Earthquake,3/29/1999,3/29/1999,Uttarakhand,,,,,,Earthquake,NA,NA
+2001 Bhuj Earthquake,1/26/2001,1/26/2001,Gujarat,,Rajasthan,Maharashtra,,,Earthquake,NA,NA
+2004 Andaman Earthquake,12/26/2004,12/26/2004,Andaman & Nicobar Islands,,,,,,Earthquake,NA,NA
+2005 Kashmir Earthquake,10/8/2005,10/8/2005,Jammu & Kashmir,,,,,,Earthquake,NA,NA
+2011 Sikkim Earthquake,9/18/2011,9/18/2011,Sikkim,,West Bengal,Bihar,,,Earthquake,NA,NA
+2015 Nepal Earthquake India,4/25/2015,4/25/2015,Bihar,,Uttar Pradesh,West Bengal,,,Earthquake,NA,NA
+2023 Joshimath Subsidence,1/2/2023,3/31/2023,Uttarakhand,,,,,,Earthquake,NA,NA
+2004 Indian Ocean Tsunami,12/26/2004,12/26/2004,Tamil Nadu,Andaman & Nicobar Islands,Kerala,Andhra Pradesh,,,Tsunami,NA,NA
+1945 Makran Tsunami,11/28/1945,11/28/1945,Gujarat,,Maharashtra,,,,Tsunami,NA,NA
+1881 Car Nicobar Tsunami,12/31/1881,12/31/1881,Andaman & Nicobar Islands,,,,,,Tsunami,NA,NA
+1998 Arunachal Pradesh Landslide,8/1/1998,8/31/1998,Arunachal Pradesh,,,,,,Landslide,NA,NA
+2010 Ladakh Cloudbursts,8/5/2010,8/6/2010,Ladakh,,,,,,Landslide,NA,NA
+2013 Kedarnath Landslide,6/16/2013,6/17/2013,Uttarakhand,,,,,,Landslide,NA,NA
+2014 Malin Landslide,7/30/2014,7/30/2014,Maharashtra,,,,,,Landslide,NA,NA
+2017 Aizawl Landslide,6/25/2017,6/25/2017,Mizoram,,,,,,Landslide,NA,NA
+2019 Kerala Landslides,8/7/2019,8/10/2019,Kerala,,,,,,Landslide,NA,NA
+2020 Rajamala Landslide,8/6/2020,8/6/2020,Kerala,,,,,,Landslide,NA,NA
+2021 Chamoli Landslide,2/7/2021,2/7/2021,Uttarakhand,,,,,,Landslide,NA,NA
+2022 Noney Landslide,6/30/2022,6/30/2022,Manipur,,,,,,Landslide,NA,NA
+2023 Manipur Landslides,7/1/2023,7/31/2023,Manipur,,,,,,Landslide,NA,NA
+2024 Wayanad Landslide,7/30/2024,8/2/2024,Kerala,,,,,,Landslide,NA,NA

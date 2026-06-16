@@ -1,0 +1,11 @@
+command: ["python", "server_databricks.py"]
+
+env:
+  - name: FLASK_ENV
+    value: production
+
+resources:
+  - name: sql-warehouse
+    sql_warehouse:
+      id: 648b6c8900959ad9
+      permission: CAN_USE
